@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirror Worlds — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><span class="half left"></span><span class="half right"></span></div>
+      <div>
+        <h1>Mirror Worlds</h1>
+        <p id="levelName">Level 1 · Hilltop Observatory</p>
+      </div>
+    </div>
+
+    <div class="remaining" aria-live="polite">
+      <div class="remaining-label">differences left</div>
+      <div class="remaining-row">
+        <span id="remainingCount">6</span>
+        <span id="progressDots" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="meters">
+      <div class="meter">
+        <span class="meter-label">time</span>
+        <span id="timeText">1:30</span>
+        <div class="bar"><div id="timeBar"></div></div>
+      </div>
+      <div class="meter small">
+        <span class="meter-label">score</span>
+        <span id="scoreText">0</span>
+      </div>
+      <div class="meter small">
+        <span class="meter-label">combo</span>
+        <span id="comboText">×0</span>
+      </div>
+    </div>
+
+    <nav class="actions">
+      <button id="hintBtn" type="button" title="Reveal one difference (H)">Hint <span id="hintCount">3</span></button>
+      <button id="lensBtn" type="button" title="Toggle magnifier (M)">Magnifier</button>
+      <button id="pauseBtn" type="button" title="Pause (P)">Pause</button>
+      <button id="restartBtn" type="button" title="Restart level (R)">Restart</button>
+    </nav>
+  </header>
+
+  <div id="levelBar" role="tablist" aria-label="Levels"></div>
+
+  <main id="boards">
+    <figure class="board" id="boardA">
+      <canvas id="canvasA" width="640" height="560" tabindex="0" aria-label="Original picture. Click a difference, or move the crosshair with arrow keys and press Enter."></canvas>
+      <figcaption>original</figcaption>
+    </figure>
+    <div id="divider" aria-hidden="true"><span>vs</span></div>
+    <figure class="board" id="boardB">
+      <canvas id="canvasB" width="640" height="560" tabindex="0" aria-label="Mirrored picture. Click a difference, or move the crosshair with arrow keys and press Enter."></canvas>
+      <figcaption>mirror world</figcaption>
+    </figure>
+    <div id="lens" hidden><canvas id="lensCanvas" width="168" height="168"></canvas></div>
+  </main>
+
+  <footer id="statusBar">
+    <p id="message" aria-live="polite">Find every difference between the two pictures. Click either side.</p>
+    <p class="keys">Mouse / touch to mark · Arrow keys + Enter · <b>H</b> hint · <b>M</b> magnifier · <b>P</b> pause · <b>R</b> restart · <b>1–4</b> level</p>
+  </footer>
+
+  <div id="overlay" hidden>
+    <div class="card">
+      <h2 id="overlayTitle">Level complete</h2>
+      <div id="overlayStars" aria-hidden="true">★★★</div>
+      <p id="overlayText"></p>
+      <div class="card-actions">
+        <button id="overlayReplay" type="button">Replay</button>
+        <button id="overlayNext" type="button">Next level →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="src/paint.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
