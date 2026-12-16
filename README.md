@@ -1,8 +1,8 @@
 # Mirror Worlds — Spot the Difference
 
-![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)
-![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/dzm823/mirror-worlds-spot-difference-20261216/rank.svg)
-![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/dzm823/mirror-worlds-spot-difference-20261216/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/dzm823/mirror-worlds-spot-difference-20261216/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/dzm823/mirror-worlds-spot-difference-20261216/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
 
 Two pictures, side by side. One is the original; the other slipped into a
 mirror world where a handful of details quietly changed. Find every
